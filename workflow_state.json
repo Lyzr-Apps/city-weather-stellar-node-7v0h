@@ -1,0 +1,11 @@
+{
+  "agents": {
+    "weather_assistant_agent": {
+      "agent_id": "69981a035c2b072508969280",
+      "name": "Weather Assistant Agent",
+      "type": "single",
+      "provider": "perplexity",
+      "model": "sonar-pro"
+    }
+  }
+}

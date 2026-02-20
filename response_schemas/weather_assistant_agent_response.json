@@ -1,0 +1,30 @@
+{
+  "agent_name": "Weather Assistant Agent",
+  "agent_id": "69981a035c2b072508969280",
+  "description": "Fetches real-time weather information for user-specified cities including current temperature, weather conditions, humidity, and wind speed. Formats data in a clean, readable conversational response.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "city": "string",
+    "country": "string",
+    "temperature_c": "number",
+    "temperature_f": "number",
+    "condition": "string",
+    "humidity": "number",
+    "wind_speed": "string",
+    "wind_direction": "string",
+    "description": "string"
+  },
+  "example_response": {
+    "city": "City name",
+    "country": "Country name",
+    "temperature_c": 0,
+    "temperature_f": 0,
+    "condition": "Weather condition",
+    "humidity": 0,
+    "wind_speed": "Wind speed with unit",
+    "wind_direction": "Wind direction",
+    "description": "Brief summary"
+  }
+}

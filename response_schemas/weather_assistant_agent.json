@@ -1,0 +1,17 @@
+{
+  "agent_name": "Weather Assistant Agent",
+  "agent_type": "text",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "city": "string",
+    "country": "string",
+    "temperature_c": "number",
+    "temperature_f": "number",
+    "condition": "string",
+    "humidity": "number",
+    "wind_speed": "string",
+    "wind_direction": "string",
+    "description": "string"
+  }
+}
